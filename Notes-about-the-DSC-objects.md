@@ -18,7 +18,7 @@ Part of cWebAdministration.  This module is pretty straightforward.  If you are 
 	  }
 
 ##cWebsite
-Part of cWebAdministration.  Several changes were made to cWebAdministration to get the site DSC to completely work.  **See the modules page for important information about the version of cWebAdministration that's required**.   
+Part of cWebAdministration.
 
 cWebsite does not always do a good job of telling you why you are getting an error, e.g. setting a PhysicalPath that does not exist produces a generic error.
 
@@ -43,7 +43,7 @@ cWebsite does not always do a good job of telling you why you are getting an err
 	  }
 
 ## cWebConfigProp 
-A child of cWebsite, so it is also part of cWebAdministration.  Several changes were made to cWebAdministration to get the web property DSC to completely work.  **See the modules page for important information about the version of cWebAdministration that's required**.  
+A child of cWebsite, so it is also part of cWebAdministration.
 
 The tricky thing about this one is that server level defaults can change how effective the generated code will be.  In this example, DSC is required at the site level because the server level is set to enabled: 
  
