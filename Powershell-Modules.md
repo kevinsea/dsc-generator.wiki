@@ -4,34 +4,10 @@ To use the generated Desired State Configuration, the target server will require
 xWebAdministration is from Microsoft.  It is used to create Virtual Directories and Web Applications
 (xWebVirtualDirectory & xWebApplication).
 
-The DSC Generator was tested with 1.3.1.
+## cWebAdministration
 
-## cWebAdministration 
-cWebAdministration is the community fork of xWebAdministration (forked well before Microsoft open sourced xWebAdministration).  xWebAdministration really does not offer enough control at the time of writing to really use it to set up an app pool.
+cWebAdministration is the community fork of xWebAdministration.  In mid-2015 only cWebAdministration had the features needed to make DSC based configuration viable for IIS AppPools and Websites.
 
-          xAppPool MyPool
-          {
-               Name = "MyPool"
-               Ensure = "Present"
+Since then Microsoft has made great progress with xWebAdministration.  xWebAdministration should be used for new DSC configurations.
 
-          }
-
-While this is a fraction of what cAppPool can do:
-
-          cAppPool MyPool
-          {
-               Name = "MyPool"
-               Ensure = "Present"
-               AutoStart = "True"
-               ManagedPipelineMode = "Integrated"
-               ManagedRuntimeVersion = "v4.0"
-               IdentityType = "NetworkService"
-               Enable32BitAppOnWin64 = "False"
-               RestartSchedule = @("02:00:00")
-               IdleTimeout = "00:00:00"
-               RestartTimeLimit = "00:00:00"
-          }
-
-Several bugs were fixed in [cWebAdministration](https://github.com/PowerShellOrg/cWebAdministration) while developing DSC Generator, but the 15-Jul-2015 commit of cWebAdministration has everything you need.
-
-Note though that with the open sourcing of xWebAdministration, cWebAdministration is no longer being maintained.  However,  since xWebAdministration has not caught up yet I would recommend using xAppPool over cAppPool and xWebSite over cWebsite if you can set your sites up with the x versions (things like the default recycle policy seem like deal breakers to me).  xAppPool and xWebSite evolve are being actively worked on, hopefully at some point soon they can truly replace cAppPool and cWebsite.
+The DSC Generator has been updated in a feature branch to use xWebAppPool.  xWebsite will be supported shortly.
