@@ -1,5 +1,7 @@
 Some notes on the in's and outs of the objects the DSC Generator uses:
 
+# cAppPool and the other 'c' prefixed object types are no longer recommended.  See [[Powershell-Modules]] for more information
+
 ## cAppPool
 
 Part of cWebAdministration.  This module is pretty straightforward.  If you are new to DSC, note that the goal is to only update the configuration if a change is required.  I have found that the  "RestartSchedule" is doing a text compare on the time, so use "03:00:00" rather than "3:00:00".  This will prevent unneeded thrash when ensuring the server is still configured properly.
@@ -71,6 +73,5 @@ What I did was use WinMerge to compare the IIS server config of my 'golden image
 These are pretty straightforward.  They uses PowerShell cmdlet Get-WindowsFeature (Windows Server 2008+) or Get-WindowsOptionalFeature (Windows 8).
 
 The DSC Generator filters the list down to web related features.  You can edit that filtering code to better meet your needs.
-
 
 
