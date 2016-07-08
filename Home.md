@@ -2,7 +2,7 @@
 
 If you are interested in using PowerShell Desired State Configuration to manage your web server configuration, the DSC Generator can help you get started.  You can run the DSC Generator on an existing server and it will generate DSC configuration code for your IIS App Pools, Sites, and Virtual Directories.  For example, it will generate the definition of your App Pools, e.g.:
 
-          #================== 'Default.Web.Site_Site' site definition ==================
+          #================== 'Default Web Site' site definition ==================
           xWebAppPool DefaultAppPool_Pool
           {
                Name = 'DefaultAppPool'
