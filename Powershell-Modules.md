@@ -2,7 +2,7 @@
 To use the generated Desired State Configuration, the target server will require one or two modules beyond what's installed with PowerShell 4.0.  These modules should be placed in **%programfiles%\WindowsPowerShell\Modules**:
 
 ## xWebAdministration  
-xWebAdministration is the only additional module needed for DSC generator v2.   Use xWebAdministration version 12.0 or higher.  It can be found in the [PowerShell Gallery](https://www.powershellgallery.com/packages/xWebAdministration/). 
+xWebAdministration is the only additional module needed for DSC generator v2.   Use xWebAdministration version 12.0 or higher.  It can be found in the [PowerShell Gallery](https://www.powershellgallery.com/packages/xWebAdministration/) and the source can be found [here](https://github.com/PowerShell/xWebAdministration). 
 
 ## cWebAdministration
 
