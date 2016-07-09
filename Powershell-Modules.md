@@ -6,4 +6,4 @@ xWebAdministration is the only additional module needed for DSC generator v2.   
 
 ## cWebAdministration
 
-v1.x versions of the DSC generation you this library, this should not be used for new work.  cWebAdministration is the community fork of xWebAdministration.  In mid-2015 only cWebAdministration had the features needed to make DSC based configuration viable for IIS AppPools and Websites.   Since then Microsoft has made great progress with xWebAdministration.  xWebAdministration should be used for new DSC configurations.**
+v1.x versions of the DSC generator use this library, this should not be used for new work.  cWebAdministration is the community fork of xWebAdministration.  In mid-2015 only cWebAdministration had the features needed to make DSC based configuration viable for IIS AppPools and Websites.   Since then Microsoft has made great progress with xWebAdministration.  xWebAdministration should be used for new DSC configurations.
