@@ -55,7 +55,7 @@ If you are interested in using PowerShell Desired State Configuration to manage 
 
 			  xWebApplication DefaultWebSite_fooy_App
 			  {
-				   Name = "/fooy"
+				   Name = "fooy"
 				   Ensure = "Present"
 				   Website = "Default Web Site"
 				   PhysicalPath = "C:\Admin\TestingStuff\a2"
