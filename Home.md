@@ -97,4 +97,4 @@ The DSC Generated focuses on generating commonly used parameters. But its easy t
 
 Modules you'll need to run the generated DSC can be found [here](/kevinsea/dsc-generator/wiki/Powershell-Modules)
 
-![example](https://cloud.githubusercontent.com/assets/3883668/17835220/f5fc5868-672f-11e6-814c-dd1354f7ac5e.PNG)
+![example](https://cloud.githubusercontent.com/assets/3883668/17838295/18150388-6798-11e6-8232-0d83262739df.PNG)
