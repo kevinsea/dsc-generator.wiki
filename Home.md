@@ -95,6 +95,6 @@ And the DSC Generator will also generate Desired State Configuration for the Win
 
 The DSC Generated focuses on generating commonly used parameters. But its easy to add additional parameters to the DSC Generator or just modify the generated DSC by hand if you only have a few sites.
 
-Modules you'll need to run the generated DSC can be found [here](/kevinsea/dsc-generator/wiki/Powershell-Modules)
+Modules you'll need to run the generated DSC can be found [[here|Powershell-Modules]]
 
 ![example](https://cloud.githubusercontent.com/assets/3883668/17838295/18150388-6798-11e6-8232-0d83262739df.PNG)
